@@ -9,7 +9,10 @@ In this git repository you will find the Python SDK and the sample code to test 
 
 # How to deploy
 1. you need Python 2 (this code has been tested using Python 2.7.3).
-2. Make sure you have all dependencies installed
+2. Make sure you have the following dependencies installed: suds and datetime
+```
+suds, datetime, os and base64
+```
 3. Modify config.py with the config provided by a Translations.com PDM
 ```
 url='https://a-pd-url.translations.com/PD'
