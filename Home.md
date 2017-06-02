@@ -11,9 +11,9 @@ In this git repository you will find the Python SDK and the sample code to test 
 1. you need Python 2 (this code has been tested using Python 2.7.3).
 2. Make sure you have the following dependencies installed: suds and datetime
 ```
-suds, datetime, os and base64
+pip install suds datetime
 ```
-3. Modify config.py with the config provided by a Translations.com PDM
+3. Modify `config.py` with the config provided by a Translations.com PDM
 ```
 url='https://a-pd-url.translations.com/PD'
 username='a-pd-username'
@@ -25,17 +25,17 @@ project='PROJECT_SHORTCODE'
 fileFormatProfile='FileDescriptor'
 submissionPrefix='Test_PY_'
 ```
-4. Run usage.py which by default is configured to send the files in the ./reources/en-US/
+4. Run usage.py which by default is configured to send the files in the `./reources/en-US/`
 ```
 send = True
 retrieve=False
 ```
-5. Once you see the files on PD modify usage.py to use the retrieve function
+5. Once you see the files on PD modify `usage.py` to use the retrieve function
 ```
 send = False
 retrieve=True
 ```
-6. You should  see now different target language folders in ./reources/ for the content retrieved, the content will be also pseudo-translated.
+6. You should  see now different target language folders in `./reources/` for the content retrieved, the content will be also pseudo-translated. In the repo we include a `./reources/de-DE` for reference.
 
 source string|pseudo-translated string
 -------------|------------------------
