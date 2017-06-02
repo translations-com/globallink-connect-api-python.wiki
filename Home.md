@@ -35,7 +35,7 @@ retrieve=False
 send = False
 retrieve=True
 ```
-6. You should  see now different target language folders in `./reources/` for the content retrieved, the content will be also pseudo-translated. In the repo we include a `./reources/de-DE` for reference.
+6. You should  see now different target language folders in `./reources/` for the content retrieved, the content will be also pseudo-translated. In the repo we include a `./reources/de-DE/` for reference.
 
 source string|pseudo-translated string
 -------------|------------------------
