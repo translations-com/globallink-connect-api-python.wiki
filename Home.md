@@ -5,7 +5,7 @@ The GlobalLink® Globalization Management Suite (GMS) is a modular set of transl
 Translations.com provides client APIs for Java, .NET, Ruby, Python and PHP.
 The client SDK contains utility methods typically needed for integration with content systems. This API internally uses SOAP to communicate with Project Director.
 
-In this git repository you will find the Python SDK for Python and the sample code to test it in your system.
+In this git repository you will find the Python SDK and the sample code to test it in your system prior starting development of a custom integration.
 
 # How to deploy
 1. you need Python 2 (this code has been tested using Python 2.7.3).
