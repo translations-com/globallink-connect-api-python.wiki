@@ -7,8 +7,14 @@ The client SDK contains utility methods typically needed for integration with co
 
 In this git repository you will find the Python SDK and the sample code to test it in your system prior starting development of a custom integration.
 
-# How to deploy
-1. you need Python 2 (this code has been tested using Python 2.7.3).
+# How to get the library
+The library is directly available through PyPi.
+```
+pip install glexchange
+```
+
+# Executing the sample code
+1. you need Python 2 (this sample code has been tested using Python 2.7.3).
 2. Make sure you have the following dependencies installed: suds and datetime
 ```
 pip install suds datetime
